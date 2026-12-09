@@ -1,5 +1,5 @@
 # Yohaku Deploy Action
-
+~~
 > **Note:** 本仓库已重命名为 **yohaku-deploy-action**（原名为 `shiroi-deploy-action`）。GitHub 会自动处理旧链接的重定向，原有 fork 和引用不受影响。
 
 这是一个利用 GitHub Action 去构建私有版本站点并部署到远程服务器的工作流。
